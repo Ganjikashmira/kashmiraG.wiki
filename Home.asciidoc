@@ -2,16 +2,17 @@ Welcome to the kashmiraG wiki!
  Greetings!
 Overall review on "Material Management Planning and Implementation" through E-Procurement in NMDC
 
-Step 1:
+STEP 1:
   The whole process of Material management starts with the requirement of material at Plant location. The annual requirements of the accessories required for the given year is given by the senior mechanical head, these requirements essentially consist of 1.Part Number 2.Item Code 3.Description of the item 4.Estimated rate based on LPR (Last Purchase rate), consumption of items during last 3-4 years. 4.Stock position at present 5.Pending orders 6.Quantity Required 7.Total Amount.
 By this the organization comes to an idea what is the total estimated cost based upon the previous years increase or decrease in the price of every individual item. Of the total amount is calculated, the estimated rate is 10% more than LRP in general.
-Step 2:
+
+STEP 2:
    After this is based upon the above estimates, the Global Exploration centre (GEC) will prepare an indent form.
 Indent form: It is a form which is prepared for ordering of goods under specified conditions of sale, the acceptance of which the supplier constitutes a contract of sale which should be approved by the Head.
-Step 3:
+STEP 3:
    The generalized technical specification of accessories for the above required materials are prepared by the senior mechanical manager.
 Since GST is implemented , Standard clauses of GST shall be incorporated in the enquiry.
-Step 4:
+STEP 4:
    After that estimation of cost of procurement is done and is recorded on the basis of estimation taken from LPR.
 Propose Procurement of the items by issuing Open tender enquiry under E-Procurement mode through NMDC service provider M/S MSTC and it is proposed to issue open tender notice in the following Newspapers.
 1.The Hindu
@@ -19,9 +20,9 @@ Propose Procurement of the items by issuing Open tender enquiry under E-Procurem
 3.Financial Express
 4.Business Standard
 5.Indian Trade Journal
-Step 5:
+STEP 5:
    The tender notice along with complete tender document will be displayed in NMDC website.
-Step 6:
+STEP 6:
    The prospective tender should abide to the Pre Qualified Conditions(PQC)
 1.The tender must have supplied at least one of the item of total items quoted by them in India/International during last 5 years.The documentary Evidence should be submitted 
 2.The tenders are required to prove to the satisfaction of NMDC
@@ -30,7 +31,7 @@ Need to incorporate the following:
   b) Warranty from the date of dispatch
   c) PBG (Performance Bank Guarentee) warrantee period with grace period and security deposit.
 are needed to be incorporated in NIT(Notice inviting for tender)
-step 7: 
+STEP 7: 
    Once the Pre qualified conditions are satisfied, the tenders are opened based on 3 bids
 1. EMD bid
 2. Technical bid
