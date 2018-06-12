@@ -67,10 +67,10 @@ The documents which can be submitted either in e-form or manual form are
 	The technical bidding documents are printed and taken for approval by TSC. The concerned officer shall approve the comments and return the documents. This is the internal process and shall not be shared with bidders.
 Similarly the dealing officer is also verifies the commercial documents and shall prepare an evaluation document which is vetted by finance officer.
 
-17. TSC meeting for confirmations and approval:
+17.TSC meeting for confirmations and approval:
 	The comments are received and a TSC meeting is conducted to prepare for the short listing of the bidders or to seek further clarifications form the bidders (Optional). And the bidders should submit their clarifications before the last date and time. Bidders clarifications are compiled and consolidated documents are sent to the dealing officer informing the receipt of clarifications from bidders.
 
-18. TSC meeting for short listing the bidders and approval:
+18.TSC meeting for short listing the bidders and approval:
 	This step is similar to step 17, the final bidders who are qualified in Techno Commercial bid is short listed and Approved by Chief – materials department and all concerned officers. The price bids of these shortlisted bidders will be opened.
 
 19.Intimation of Price bid opening date and time:
@@ -79,7 +79,7 @@ Similarly the dealing officer is also verifies the commercial documents and shal
 20.Opening of Price Bids:
 	The opening of price bids of short listed bidders will be opened in the presence of dealing officers. The comparative statement is prepared and signed by officers in materials department and finance department. The price comparative statement is prepared automatically in MSTC. Landed cost is determined in the comparative statement for each item. Ranking for each item or group of items is done. Comparisons are made to determine L-1 rates (evaluated least rate) with respect to LPR (Last Purchase Rate).
 
-21. TSC meeting and approval:
+21.TSC meeting and approval:
 	The meeting is conducted and recommendations documents are prepared and signed by the TSC members and approved by the concerned officers form Materials department and finance departments.
 
 22.Negotiations with L-1:
